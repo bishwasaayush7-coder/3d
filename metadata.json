@@ -1,0 +1,6 @@
+{
+  "name": "Hamro Cafe",
+  "description": "Interactive 3D and AR QR restaurant menu for Hamro Cafe & Kitchen with smart cart, NPR billing, Khalti/eSewa & WhatsApp checkout, and Owner QR Code Generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

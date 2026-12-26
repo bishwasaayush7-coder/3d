@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Hamro Cafe</string>
+    <string name="default_cafe_name">Hamro Cafe &amp; Kitchen</string>
+    <string name="default_cafe_tagline">3D &amp; AR Dining Experience</string>
+    <string name="table_badge_format">Table %1$s</string>
+    <string name="view_in_ar_label">View in AR (टेबलमा हेर्नुहोस्)</string>
+    <string name="add_to_cart_label">Add to Cart</string>
+    <string name="owner_qr_button">Owner / QR</string>
+    <string name="search_placeholder">Search momo, burger, coffee...</string>
+    <string name="confirm_order_label">Confirm Order</string>
+    <string name="send_whatsapp_label">Send Order via WhatsApp</string>
+    <string name="pay_khalti_label">Pay via Khalti</string>
+    <string name="pay_esewa_label">Pay via eSewa</string>
+</resources>
